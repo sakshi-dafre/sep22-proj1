@@ -10,3 +10,5 @@ cat
 some change done by user01
 second line
 
+i am rewriting a.txt
+adding some
